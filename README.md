@@ -1,0 +1,39 @@
+# Sajjad Mosaheb
+
+**AI Engineer** working on **LLM systems, local inference optimization, enterprise RAG, and applied machine learning**.
+
+I build production AI systems end-to-end — from statistical modeling and data pipelines to FastAPI backends, MCP integrations, and Dockerized deployments. My academic background combines a **B.Sc. in Statistics** and an **M.Sc. in Computer Science (Artificial Intelligence)**.
+
+---
+
+### Selected Projects
+
+#### [llamacpp-autotune](https://github.com/sajjadmosaheb/llamacpp-autotune)
+Zero-dependency, hardware-aware benchmarking and configuration optimization toolkit for local `llama.cpp` GGUF inference.
+- Native GGUF metadata parser and cross-platform GPU/runtime discovery (Windows, Linux, macOS)
+- Automated VRAM-headroom fit search, MoE expert-cache sweeps (`--moe-cache-mib`), speculative decoding (`draft-mtp`, `ngram-mod`), and PLE CPU offloading
+- Measured **+29% generation throughput** on RTX 5060 Ti 16 GB (`Qwen4-35B-A3B Q4_K_M`, 32K context)
+- Reproducible per-model server launchers and cross-platform CI test suite
+
+#### [MatchLens](https://github.com/sajjadmosaheb/matchlens-app) · [Live App](https://matchlens.sajjadmosaheb.ir)
+Production football analytics and real-time post-match verification platform (Web/PWA & signed Android APK).
+- xG-blended Dixon-Coles goal modeling (`ρ = -0.10`, 90-day time decay, league strength normalization) and Negative Binomial count models across 53 full- and half-match indicators
+- Dual-source telemetry cross-verification (`FotMob × SofaScore/Opta`), real-time post-match reconciliation, and Single-Flight request coalescing
+- Built with FastAPI, Async SQLAlchemy, PostgreSQL, React, TypeScript, Docker, and Nginx
+
+#### [Key o Koja](https://sajjadmosaheb.ir/keyokoja)
+Multi-modal urban rendezvous optimizer for Tehran combining Metro, BRT networks, and driving-time routing with dynamic candidate hub generation.
+
+---
+
+### Engineering Focus
+- **LLM Systems & Tooling:** Enterprise RAG, MCP (Model Context Protocol) tool servers, local open-weights LLM evaluation
+- **Inference & Performance:** `llama.cpp`, `vLLM`, GGUF quantization, VRAM-constrained GPU optimization
+- **Applied ML & Statistics:** Probabilistic forecasting, ticket triage & routing systems, model evaluation & reproducibility
+- **Backend & Production Systems:** Python, FastAPI, PostgreSQL, Redis, Docker, GitHub Actions
+
+### Teaching
+Data Science & KNIME Instructor at System Group Training Institute — designed a 52-hour curriculum and delivered 60 instructional hours across two cohorts of [*Introductory Data Science with KNIME Analytics Platform*](https://education.systemgroup.net/courses/data-science-with-knime-analytics-platform/).
+
+### Links
+[Website](https://sajjadmosaheb.ir) · [LinkedIn](https://www.linkedin.com/in/sajjadmosaheb/) · [MatchLens](https://matchlens.sajjadmosaheb.ir)
