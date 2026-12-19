@@ -28,7 +28,7 @@ Production football analytics and real-time post-match verification platform (We
 - Dual-source telemetry cross-verification (`FotMob × SofaScore/Opta`), real-time post-match reconciliation, and Single-Flight request coalescing
 - Built with FastAPI, Async SQLAlchemy, PostgreSQL, React, TypeScript, Docker, and Nginx
 
-#### [Key o Koja](https://sajjadmosaheb.ir/keyokoja)
+#### [Key o Koja](https://sajjadmosaheb.ir/apps/keyokoja)
 Multi-modal urban rendezvous optimizer for Tehran combining Metro, BRT networks, and driving-time routing with dynamic candidate hub generation.
 
 ---
