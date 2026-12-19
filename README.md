@@ -15,6 +15,13 @@ Zero-dependency, hardware-aware benchmarking and configuration optimization tool
 - Measured **+29% generation throughput** on RTX 5060 Ti 16 GB (`Qwen4-35B-A3B Q4_K_M`, 32K context)
 - Reproducible per-model server launchers and cross-platform CI test suite
 
+#### [persian-rag-eval](https://github.com/sajjadmosaheb/persian-rag-eval)
+Modular Persian RAG pipeline and reproducible IR evaluation benchmark supporting both 100% local inference (`llama.cpp`, `Ollama`, `vLLM`, `BAAI/bge-m3`) and OpenAI-compatible APIs for embeddings and generation.
+- Persian normalization (`ي/ك → ی/ک`, digits, diacritics, ZWNJ), conservative stemming, and sentence-aware chunking
+- Okapi BM25, portable Dense JSON / ChromaDB vector store, Hybrid RRF, and pluggable reranking
+- Grounded inline citations, prompt-injection isolation, abstention, and thread-safe per-session memory
+- Reproducible IR benchmark reporting `Recall@1/3/5`, `MRR@5`, `nDCG@5`, and `p50/p95` latency
+
 #### [MatchLens](https://github.com/sajjadmosaheb/matchlens-app) · [Live App](https://matchlens.sajjadmosaheb.ir)
 Production football analytics and real-time post-match verification platform (Web/PWA & signed Android APK).
 - xG-blended Dixon-Coles goal modeling (`ρ = -0.10`, 90-day time decay, league strength normalization) and Negative Binomial count models across 53 full- and half-match indicators
