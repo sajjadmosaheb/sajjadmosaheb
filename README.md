@@ -8,12 +8,12 @@ I build production AI systems end-to-end — from statistical modeling and data 
 
 ### Selected Projects
 
-#### [llamacpp-autotune](https://github.com/sajjadmosaheb/llamacpp-autotune)
-Zero-dependency, hardware-aware benchmarking and configuration optimization toolkit for local `llama.cpp` GGUF inference.
-- Native GGUF metadata parser and cross-platform GPU/runtime discovery (Windows, Linux, macOS)
+#### [llamacpp-autotune](https://github.com/sajjadmosaheb/llamacpp-autotune) (`v0.2.1`)
+Zero-dependency, hardware-aware benchmarking and configuration optimization toolkit for local `llama.cpp` GGUF inference — distributed with prebuilt cross-platform standalone binaries (Windows portable zip with PE metadata, Linux x64, macOS arm64) and SLSA/Sigstore build provenance attestations.
+- Native GGUF metadata parser, smart layered model discovery (LM Studio configs + fast drive scan), and automatic standalone `llama.cpp` + CUDA runtime downloader
 - Automated VRAM-headroom fit search, MoE expert-cache sweeps (`--moe-cache-mib`), speculative decoding (`draft-mtp`, `ngram-mod`), and PLE CPU offloading
-- Measured **+29% generation throughput** on RTX 5060 Ti 16 GB (`Qwen4-35B-A3B Q4_K_M`, 32K context)
-- Reproducible per-model server launchers and cross-platform CI test suite
+- Measured **+28.3% generation throughput** on RTX 5060 Ti 16 GB (`Qwen4-35B-A3B Q4_K_M`, 32K context: `61.5 → 78.9 tok/s`, up to `89.8 tok/s` with PLE offload)
+- 3-run median/stdev final validation, reproducible per-model server launchers, 120+ GPU-free unit tests, and multi-OS GitHub Actions CI
 
 #### [persian-rag-eval](https://github.com/sajjadmosaheb/persian-rag-eval)
 Modular Persian RAG pipeline and reproducible IR evaluation benchmark supporting both 100% local inference (`llama.cpp`, `Ollama`, `vLLM`, `BAAI/bge-m3`) and OpenAI-compatible APIs for embeddings and generation.
