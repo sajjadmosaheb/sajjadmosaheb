@@ -22,11 +22,11 @@ Modular Persian RAG pipeline and reproducible IR evaluation benchmark supporting
 - Grounded inline citations, prompt-injection isolation, abstention, and thread-safe per-session memory
 - Reproducible IR benchmark reporting `Recall@1/3/5`, `MRR@5`, `nDCG@5`, and `p50/p95` latency
 
-#### [opencode-boost](https://github.com/sajjadmosaheb/opencode-boost) (`v1.1.0`)
+#### [opencode-boost](https://github.com/sajjadmosaheb/opencode-boost) (`v1.2.0`)
 Zero-dependency, cross-platform OpenCode V2 harness upgrader bringing proven multi-agent workflows, curated open-source skills, and safe config management to any OS.
-- Curated bundle of **169 open-source `SKILL.md` skills** (MIT / Apache-2.0 / BSD), **5 specialized subagents** (`advisor`, `coordinator`, `forecaster`, `verifier`, `worker-cheap`), **7 slash commands**, Modus V2 theme, and read-only shell safety defaults
+- Curated bundle of **174 open-source `SKILL.md` skills** (MIT / Apache-2.0 / BSD — including 5 first-party MIT skills for Office, PDF, and paper decomposition), **5 specialized subagents** (`advisor`, `coordinator`, `forecaster`, `verifier`, `worker-cheap`), **7 slash commands**, Modus V2 theme, and read-only shell safety defaults
 - Safe JSONC parser & deep-merge engine (never touches `providers`, `model`, or `$schema`), path-safe timestamped backups & `--rollback`, and native `.sh` / `.bat` / `.ps1` installers
-- Verified with 31 unit & end-to-end CLI tests across Ubuntu, macOS, and Windows GitHub Actions CI
+- Verified with 32 unit, hygiene & end-to-end CLI tests across Ubuntu, macOS, and Windows GitHub Actions CI
 
 #### [MatchLens](https://github.com/sajjadmosaheb/matchlens-app) · [Live App](https://matchlens.sajjadmosaheb.ir)
 Production football analytics and real-time post-match verification platform (Web/PWA & signed Android APK).
