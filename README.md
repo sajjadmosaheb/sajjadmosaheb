@@ -22,11 +22,11 @@ Modular Persian RAG pipeline and reproducible IR evaluation benchmark supporting
 - Grounded inline citations, prompt-injection isolation, abstention, and thread-safe per-session memory
 - Reproducible IR benchmark reporting `Recall@1/3/5`, `MRR@5`, `nDCG@5`, and `p50/p95` latency
 
-#### [opencode-boost](https://github.com/sajjadmosaheb/opencode-boost) (`v1.2.0`)
-Zero-dependency, cross-platform OpenCode V2 harness upgrader bringing proven multi-agent workflows, curated open-source skills, and safe config management to any OS.
-- Curated bundle of **174 open-source `SKILL.md` skills** (MIT / Apache-2.0 / BSD — including 5 first-party MIT skills for Office, PDF, and paper decomposition), **5 specialized subagents** (`advisor`, `coordinator`, `forecaster`, `verifier`, `worker-cheap`), **7 slash commands**, Modus V2 theme, and read-only shell safety defaults
-- Safe JSONC parser & deep-merge engine (never touches `providers`, `model`, or `$schema`), path-safe timestamped backups & `--rollback`, and native `.sh` / `.bat` / `.ps1` installers
-- Verified with 32 unit, hygiene & end-to-end CLI tests across Ubuntu, macOS, and Windows GitHub Actions CI
+#### [opencode-boost](https://github.com/sajjadmosaheb/opencode-boost) (`v2.0.0`)
+Zero-dependency, token-efficient cross-platform OpenCode V2 harness upgrader bringing proven multi-agent workflows, opt-in skill packs, and safe config management to any OS.
+- **12 opt-in skill packs** (**134 deduplicated open-source `SKILL.md` skills** total) — lean `core` default installs **24 skills (~805 est. tokens)**, cutting prompt overhead by **~95%** vs. monolithic packs
+- Includes 5 specialized subagents (`advisor`, `coordinator`, `forecaster`, `verifier`, `worker-cheap`), 7 slash commands, Modus V2 theme, safe JSONC deep-merge, and `--prune` / `--rollback`
+- Verified with 32 unit, hygiene & token-budget tests across Ubuntu, macOS, and Windows GitHub Actions CI
 
 #### [MatchLens](https://github.com/sajjadmosaheb/matchlens-app) · [Live App](https://matchlens.sajjadmosaheb.ir)
 Production football analytics and real-time post-match verification platform (Web/PWA & signed Android APK).
